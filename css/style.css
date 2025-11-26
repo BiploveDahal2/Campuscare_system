@@ -1,0 +1,449 @@
+/* 1. Global Styles and Resets */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f8f8f8; /* Light background (was #1a1a2e) */
+    color: #333333; /* Dark text for contrast (was #e4e4e4) */
+    min-height: 100vh;
+}
+
+a {
+    color: #7289da;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #5b6fb8; /* Slightly darker blue on hover */
+}
+
+/* 2. Button and Form Element Base Styles */
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 600;
+    text-align: center;
+    border: none;
+    transition: transform 0.2s, box-shadow 0.2s;
+    margin-top: 15px;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Darkened shadow for light theme */
+}
+
+.btn-action {
+    background-color: #7289da; /* Discord Blue - Kept */
+    color: white;
+}
+
+.btn-action:hover {
+    background-color: #677bc4; /* Kept */
+}
+
+.btn-secondary {
+    background-color: #bbbbbb; /* Light Gray (was #4a4e69) */
+    color: #333333; /* Dark text */
+}
+
+.btn-secondary:hover {
+    background-color: #aaaaaa;
+}
+
+.btn-info {
+    background-color: #43b581; /* Green - Kept */
+    color: white;
+}
+
+.btn-success {
+    background-color: #43b581; /* Green - Kept */
+    color: white;
+}
+
+/* 3. Auth/Form Container Styles (Login, Signup, Request Aid) */
+.auth-body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background: #ffffff; /* White container (was #232731) */
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15); /* Lighter shadow for white background */
+    width: 100%;
+    max-width: 400px;
+    margin: 50px auto;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #555555; /* Dark label text (was #99aab5) */
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cccccc; /* Light border (was #4a4e69) */
+    border-radius: 6px;
+    background-color: #ffffff; /* White input background (was #1a1a2e) */
+    color: #333333; /* Dark input text (was #e4e4e4) */
+    font-size: 1rem;
+    resize: vertical;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #7289da;
+    box-shadow: 0 0 5px rgba(114, 137, 218, 0.5);
+    outline: none;
+}
+
+.logo {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 5px;
+    color: #1a1a2e; /* Dark heading color (was #ffffff) */
+    font-weight: 700;
+}
+
+.sub-heading {
+    text-align: center;
+    color: #666666; /* Darker sub-heading color (was #99aab5) */
+    margin-bottom: 25px;
+    font-size: 0.9rem;
+}
+
+.switch-link {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 0.9rem;
+}
+
+.error {
+    color: #ff5555;
+    text-align: center;
+    margin-top: 10px;
+}
+
+/* 4. Navigation Bar */
+.navbar {
+    background-color: #ffffff; /* White navbar (was #2c2f33) */
+    padding: 15px 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Lighter shadow */
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.navbar li a {
+    color: #555555; /* Dark link color (was #99aab5) */
+    padding: 10px 20px;
+    display: block;
+    font-weight: 600;
+    border-radius: 6px;
+}
+
+.navbar li a:hover,
+.navbar li a.active {
+    background-color: #eeeeee; /* Very light gray hover (was #4a4e69) */
+    color: #333333; /* Dark text on active/hover */
+}
+
+/* 5. Home/Dashboard Layout Styles */
+.main-content {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.main-dashboard {
+    padding: 20px;
+}
+
+/* Added for admin dashboard styling consistency */
+.main-dashboard h1 {
+    color: #1a1a2e;
+}
+/* end addition */
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.dashboard-card {
+    background: #ffffff; /* White card (was #2c2f33) */
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Lighter shadow */
+    text-align: center;
+}
+
+.dashboard-card h3 {
+    color: #7289da;
+    margin-bottom: 10px;
+}
+
+.dashboard-card p {
+    color: #666666; /* Dark text (was #99aab5) */
+}
+
+/* 6. Request Aid Form Page Specific Styles */
+.form-page .card-large {
+    background: #ffffff; /* White card (was #232731) */
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.text-center {
+    text-align: center;
+}
+
+/* Alert Messages (Used in Request Aid Form and Status Page) */
+.alert {
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    font-size: 0.95rem;
+}
+
+.alert i {
+    margin-right: 10px;
+    font-size: 1.2rem;
+}
+
+.success-alert {
+    background-color: #43b5811a; /* Very light green background */
+    color: #43b581;
+    border: 1px solid #43b581;
+}
+
+.error-alert {
+    background-color: #ff55551a; /* Very light red background */
+    color: #ff5555;
+    border: 1px solid #ff5555;
+}
+
+/* 7. Confirmation Modal Styles (NEW) */
+.modal-overlay {
+    display: none; /* Hidden by default */
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    visibility: hidden;
+}
+
+.modal-overlay.active {
+    display: flex;
+    opacity: 1;
+    visibility: visible;
+}
+
+.modal-content {
+    background: #ffffff; /* White modal content (was #2c2f33) */
+    padding: 30px;
+    border-radius: 10px;
+    width: 90%;
+    max-width: 450px;
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.4);
+    transform: scale(0.95);
+    color: #333333; /* Dark text */
+}
+
+.modal-overlay.active .modal-content {
+    transform: scale(1);
+}
+
+.modal-content h2 {
+    color: #7289da;
+    margin-bottom: 10px;
+}
+
+.confirmation-details {
+    background: #f0f0f0; /* Light gray background (was #1a1a2e) */
+    padding: 15px;
+    border-radius: 6px;
+    margin: 20px 0;
+    border: 1px dashed #cccccc; /* Lighter border (was #4a4e69) */
+}
+
+.confirmation-details p {
+    margin: 5px 0;
+    font-size: 0.95rem;
+}
+
+.confirmation-details strong {
+    color: #1a1a2e; /* Dark strong text (was #ffffff) */
+}
+
+.warning-text {
+    color: #faa61a; /* Warning yellow */
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.modal-actions {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.modal-actions .btn {
+    flex-grow: 1;
+    margin-top: 0;
+}
+
+/* 8. Request Status Page Styles (NEW) */
+.center-message {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: calc(100vh - 80px);
+    text-align: center;
+}
+
+.status-card {
+    background: #ffffff; /* White status card (was #232731) */
+    padding: 50px 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+    max-width: 500px;
+}
+
+.success-icon {
+    font-size: 4rem;
+    color: #43b581;
+    margin-bottom: 15px;
+}
+
+.info-icon {
+    font-size: 4rem;
+    color: #7289da;
+    margin-bottom: 15px;
+}
+
+.status-card h1 {
+    color: #1a1a2e; /* Dark text (was #ffffff) */
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.status-card p {
+    color: #666666; /* Dark text (was #99aab5) */
+    margin-bottom: 25px;
+    font-size: 1.1rem;
+}
+
+/* 9. Data Table Styles (Used in Admin Dashboard) */
+.data-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    margin-top: 20px;
+    background-color: #ffffff; /* White table body (was #2c2f33) */
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.data-table th, .data-table td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #eeeeee; /* Very light separator (was #4a4e69) */
+    font-size: 0.9rem;
+    color: #333333; /* Dark text color */
+}
+
+.data-table th {
+    background-color: #f0f0f0; /* Light gray header (was #232731) */
+    color: #555555; /* Dark header text (was #99aab5) */
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    position: sticky;
+    top: 0;
+}
+
+.data-table tbody tr:hover {
+    background-color: #fafafa; /* Subtle light hover effect (was #3c3f56) */
+}
+
+/* First and Last row border-radius fix */
+.data-table thead tr:first-child th:first-child { border-top-left-radius: 10px; }
+.data-table thead tr:first-child th:last-child { border-top-right-radius: 10px; }
+
+.data-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* Specific Column Styles */
+.data-table .amount {
+    font-weight: 700;
+    color: #43b581; /* Green for money - Kept */
+}
+
+.data-table .req-desc {
+    max-width: 150px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Small Button Fix for Table Actions */
+.btn-small {
+    padding: 5px 10px;
+    font-size: 0.85rem;
+    margin-top: 0;
+    line-height: 1;
+}
+
+.action-buttons button {
+    margin-right: 5px;
+}
