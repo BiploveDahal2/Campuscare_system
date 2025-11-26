@@ -1,26 +1,63 @@
-# Campus Care System
+# 🎓 Campus Care System
 
-## 📌 Project Overview
-[cite_start]Campus Care System is a full-stack crowdfunding platform engineered to enable students to request and receive emergency financial aid[cite: 46]. This project demonstrates efficient system design, secure transaction handling, and robust database management.
+Campus Care System is a full-stack crowdfunding platform built to help students request and receive **emergency financial aid** quickly and securely.  
+This project highlights efficient system architecture, secure transaction handling, and real-time data management.
 
-## 🚀 Key Features
-* [cite_start]**Crowdfunding Engine:** Allows students to create funding requests for critical emergencies[cite: 46].
-* [cite_start]**Secure Transactions:** Implemented a secure payment gateway to ensure safe fund transfers between users[cite: 47].
-* [cite_start]**Real-Time Tracking:** Robust database design tracks donations and user transactions in real-time[cite: 47].
-* [cite_start]**Responsive Design:** Fully responsive web interface ensuring accessibility across mobile and desktop devices[cite: 48].
+---
+
+## ✨ Features
+
+### 🚀 Crowdfunding Engine
+Students can create emergency funding requests while donors contribute instantly.
+
+### 🔐 Secure Transactions
+Built-in secure payment workflow ensures safe and reliable fund transfers.
+
+### 📊 Real-Time Donation Tracking
+Optimized MySQL database structure updates contributions and transactions live.
+
+### 📱 Responsive UI
+Modern, mobile-friendly interface offering a seamless experience across all devices.
+
+---
 
 ## 🛠️ Tech Stack
-* **Backend:** PHP (Native)
-* **Database:** MySQL
-* **Frontend:** HTML, CSS, JavaScript
-* **Tools:** Git, VS Code
 
-## ⚙️ Setup Instructions
-1. **Database:** Import the included `.sql` file into your MySQL database (via phpMyAdmin).
-2. **Config:** Update the database connection settings in your PHP config file.
-3. **Run:** Deploy the project on a local server like XAMPP or WAMP.
+| Layer        | Technologies           |
+|--------------|-------------------------|
+| **Backend**  | PHP (Native)            |
+| **Database** | MySQL                   |
+| **Frontend** | HTML, CSS, JavaScript   |
+| **Tools**    | Git, VS Code            |
+
+---
+
+## ⚙️ Installation & Setup
+
+1. **Import Database**  
+   Import the provided `.sql` file into your MySQL server using phpMyAdmin or MySQL CLI.
+
+2. **Configure Database**  
+   Update your PHP configuration file with your database credentials.
+
+3. **Run on Localhost**  
+   Use XAMPP, WAMP, or Laragon to host the project locally.
+
+4. **Launch the Project**  
+   Open your browser and go to:  
+
+---
 
 ## 👤 Author
-**Biplob Dahal**
-* [cite_start]Master of Computing and Information Systems (MCIS) - Youngstown State University [cite: 30]
-* [cite_start]Backend & Android Developer [cite: 2]
+
+### **Biplob Dahal**
+Master of Computing and Information Systems (MCIS)  
+Youngstown State University  
+
+**Backend & Android Developer**
+
+---
+
+## ⭐ Support
+If you found this project helpful, feel free to star ⭐ the repository and contribute!
+
